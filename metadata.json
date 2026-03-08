@@ -1,0 +1,5 @@
+{
+  "name": "人群解谜 (Untangle Crowd)",
+  "description": "一个基于 Canvas 的益智小游戏。通过正确的顺序点击角色，让他们沿着面朝方向走出屏幕，避开重重阻碍。",
+  "requestFramePermissions": []
+}
